@@ -1,0 +1,69 @@
+# Local environments, credentials and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.jupyter/
+.env
+.env.*
+*.env
+!.env.example
+!env.example
+*.pem
+*.key
+credentials*.json
+*.log
+*.zip
+*.tar
+*.tar.gz
+*.pth
+*.pt
+*.pkl
+*.joblib
+*.safetensors
+*.exe
+__MACOSX/
+.DS_Store
+Thumbs.db
+.vscode/
+starter_original/
+*.egg-info/
+
+# Local exports and private configuration
+/ATT LÄMNA IN*/
+/att lämna in*/
+/*_template.ipynb
+/*_starter.ipynb
+/*template.pptx
+*.lock.bak
+*.sqlite*
+*.pfx
+*.p12
+*.env.*
+!.env.example
+*.tar.bz2
+*.7z
+*.rar
+*.bak
+*.tmp
+*.bin
+*.onnx
+*.ckpt
+*.npy
+*.npz
+*.parquet
+*.pickle
+*validation.json
+RUBRIC_CHECK.*
+
+# Reviewed portfolio files
+# Review new paths before adding them to this list.
+/*
+!/figures/
+/figures/*
+!/README.md
+!/.gitignore
+!/analysis_correlations.csv
+!/figures/02_time_trends.png
